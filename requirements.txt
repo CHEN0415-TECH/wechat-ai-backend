@@ -1,0 +1,6 @@
+requests>=2.31
+openai>=1.0,<4
+psycopg[binary]>=3.1
+
+# 本地如需猫狗分类工具，请另外安装：torch torchvision pillow
+# 云端默认 ENABLE_CATDOG=false，不安装这些重依赖
